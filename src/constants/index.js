@@ -252,7 +252,7 @@ const experiences = [
     company_name: "Karmun",
     icon: creator,
     iconBg: "#E6DEDD",
-    date: "During college",
+    date: "2022 - 2024",
     points: [
       "Co-founded a web agency and delivered freelance client projects, owning requirements, client communication, and delivery.",
       "Designed and developed full-stack web applications tailored to client business specifications.",
